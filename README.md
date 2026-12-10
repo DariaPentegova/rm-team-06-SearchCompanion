@@ -26,5 +26,6 @@
     - [UC-RIDE-03](docs/use-cases/uc-ride-03.md)
     - [UC-RIDE-04](docs/use-cases/uc-ride-04.md)
     - [UC-RIDE-05](docs/use-cases/uc-ride-05.md)
+    - [UC-RIDE-06](docs/use-cases/uc-ride-06.md)
 11. [Матрица трассировки требований](docs/traceability.md)
 12. [Журнал изменений требований](CHANGELOG.md)
